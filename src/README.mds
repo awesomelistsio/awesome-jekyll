@@ -1,0 +1,61 @@
+doc "Awesome Name" {
+  badges [
+    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
+    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
+    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
+    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
+    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
+    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
+    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
+    custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
+  ]
+  toc = auto
+
+  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  |
+  | > A curated list of resources for
+  |
+  | Statement about the importance of the topic. Statement about who the list is intended for.
+  |
+  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+
+  section "Section" {
+    | About this section. Keep this short and focused on what the resources represent.
+    |
+    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
+    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  }
+
+  section "Another Section" {
+    section "Subsection" {
+      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
+      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
+    }
+  }
+
+  section "Related Awesome Lists" {
+    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
+    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+  }
+
+  section "Contribute" {
+    | Contributions are welcome. Please ensure your submission fully follows the requirements outlined in [`CONTRIBUTING.md`](CONTRIBUTING.md), including formatting, scope alignment, and category placement.
+    |
+    | Pull requests that do not adhere to the contribution guidelines may be closed.
+  }
+
+  section "License" {
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
+  }
+
+  section "Maintenance" {
+    | This template includes GitHub Actions workflows for automated link checking:
+    |
+    | - **Links (PR)** checks Markdown links on pull requests.
+    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
+    |
+    | You can tune link checking behavior in `lychee.toml`.
+    |
+    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
+  }
+}

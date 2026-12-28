@@ -1,5 +1,8 @@
-blank_issues_enabled: true
+blank_issues_enabled: false
 contact_links:
-  - name: Questions / Discussion
-    url: https://github.com
-    about: Use Discussions (if enabled) or open a blank issue with context.
+  - name: mdsc Documentation
+    url: https://mdsclang.com
+    about: Learn how README.md and CHANGELOG.md are compiled from src/*.mds.
+  - name: LoomCFG Documentation
+    url: https://loomcfg.com
+    about: Learn how awesome-lists.json is generated from src/awesome-lists.loom.

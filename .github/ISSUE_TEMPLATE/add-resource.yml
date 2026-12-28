@@ -1,7 +1,14 @@
 name: Add a resource
-description: Suggest a new link to include in this Awesome List.
+description: Suggest a new link to include in this Awesome List (one resource per issue).
 title: "Add: <resource name>"
+labels: ["resource-request"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        We use an **Issue-first** workflow so contributors don't need to install [`mdsc`](https://mdsclang.com) or [`loom`](https://loomcfg.com).
+        If your submission is accepted, a maintainer will update `src/README.mds` and regenerate `README.md`.
+
   - type: input
     id: name
     attributes:
@@ -13,8 +20,16 @@ body:
   - type: input
     id: url
     attributes:
-      label: URL
+      label: Canonical URL
       placeholder: "https://example.com"
+    validations:
+      required: true
+
+  - type: input
+    id: category
+    attributes:
+      label: Proposed category / section
+      placeholder: "Tools -> Validation"
     validations:
       required: true
 
@@ -22,26 +37,41 @@ body:
     id: description
     attributes:
       label: Short description
-      description: One sentence describing what it is and why it belongs here.
-      placeholder: "A curated directory of…"
+      description: One concise, neutral sentence explaining what it is and why it belongs here.
+      placeholder: "A curated directory of..."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: disclosure
+    attributes:
+      label: Contributor disclosure
+      description: What is your relationship to this resource?
+      options:
+        - "No affiliation"
+        - "Creator / Owner / Maintainer"
+        - "Employee / Team Member / Representative"
+        - "Affiliate / Partner"
+        - "Other (specify in Additional information)"
     validations:
       required: true
 
   - type: textarea
-    id: placement
+    id: notes
     attributes:
-      label: Where should it go?
-      description: Section name + (optional) suggested ordering.
-      placeholder: "Section: Tools → Validation"
+      label: Additional information
+      description: Optional context (license, pricing, maintenance status, or disclosure details).
     validations:
       required: false
 
   - type: checkboxes
     id: checks
     attributes:
-      label: Checks
+      label: Submission checks
       options:
-        - label: I confirmed the link loads in a browser.
+        - label: This issue submits only one distinct resource and canonical URL.
           required: true
-        - label: I confirmed this isn’t a duplicate of an existing entry.
+        - label: I confirmed the link loads in a browser and is publicly accessible.
+          required: true
+        - label: I confirmed this is not already listed in the repository.
           required: true

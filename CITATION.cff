@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "Awesome Jekyll"
+message: "If you reference this curated list, please cite it as below."
+type: dataset
+authors:
+  - family-names: Himpfen
+    given-names: Brandon
+repository-code: "https://github.com/awelist/awesome-jekyll"
+url: "https://github.com/awelist/awesome-jekyll"
+license: CC0-1.0
+version: "2.2.1"
+date-released: "2026-12-28"

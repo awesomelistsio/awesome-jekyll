@@ -1,0 +1,19 @@
+# Canonical manifest source for awelist/awesome-lists-template.
+# Compile to awesome-lists.json during template releases/syncs; do not ship to child repos.
+
+template {
+  name = "awesome-lists"
+  version = "2.3.0"
+}
+
+compliance {
+  contributing_required = true
+  license_required = true
+  pull_request_template_required = true
+  contributor_disclosure_required = true
+}
+
+integrations {
+  zenodo = false
+  citation_cff = false
+}

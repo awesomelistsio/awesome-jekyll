@@ -1,0 +1,28 @@
+name: Source Check (mdsc / loom)
+
+on:
+  pull_request:
+    paths:
+      - "src/**"
+      - "README.md"
+      - "CHANGELOG.md"
+      - "awesome-lists.json"
+  workflow_dispatch:
+
+jobs:
+  check-sources:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verify src/ files exist
+        run: |
+          test -f src/README.mds
+          test -f src/CHANGELOG.mds
+          test -f src/awesome-lists.loom
+          echo "All canonical source files are present."
+
+      - name: Check mdsc / loom drift (enable once pinned release binaries are configured)
+        run: |
+          echo "TODO: Install pinned mdsc and loom versions and run drift checks against README.md, CHANGELOG.md, and awesome-lists.json."
